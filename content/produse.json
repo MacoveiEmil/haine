@@ -10,7 +10,12 @@
         "categorie_frunza": "/categorie/baieti-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "baieti",
-        "marimi": [],
+        "marimi": [
+            "L",
+            "M",
+            "S",
+            "XL"
+        ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-nike-jdb-ess-draft-jacket/"
@@ -5347,7 +5352,7 @@
             28,
             29
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-cizme-de-iarna-copii/"
     },
@@ -8619,7 +8624,7 @@
             28,
             29
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-cizme-de-iarna-copii-8856400/"
     },
@@ -11202,7 +11207,7 @@
             "158-166",
             167
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-j6yl10/"
     },
@@ -13566,10 +13571,6 @@
         "tip": "Pantofi Sport",
         "gen": "baieti",
         "marimi": [
-            24,
-            25,
-            26,
-            27,
             28,
             29,
             30,
@@ -16233,10 +16234,7 @@
             106,
             118,
             130,
-            142,
-            154,
-            166,
-            172
+            142
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -17758,7 +17756,7 @@
             "122-128",
             "134-140"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/konges-slojd-pulover-de-lana-pentru-copii-billi-sweater/"
     },
@@ -18147,7 +18145,7 @@
             158,
             164
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-bomber-de-tranzitie-fete-croiala-supradimensionata-fara-gluga/"
     },
@@ -18172,7 +18170,7 @@
             158,
             164
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-bomber-pentru-fete-neagra-croiala-oversize-fara-gluga/"
     },
@@ -18335,7 +18333,7 @@
             116,
             128
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geaca-baieti/"
     },
@@ -18359,7 +18357,7 @@
             158,
             164
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-softshell-pentru-fete-rezistenta-la-vant-gluga-hidrofob/"
     },
@@ -18446,7 +18444,7 @@
             152,
             158
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/vesta-fete-302874682/"
     },
@@ -18465,7 +18463,7 @@
             128,
             140
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/copii-78645/"
     },
@@ -20596,7 +20594,7 @@
             35,
             36
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-1152410k/"
     },
@@ -22699,7 +22697,7 @@
             35,
             36
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-sneakers-pentru-copii-hiivin/"
     },
@@ -22722,7 +22720,7 @@
             "128-134",
             "140-146"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/mini-rodini-geaca-copii-ritzratz-4/"
     },
@@ -23759,7 +23757,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-w2670/"
     },
@@ -25005,7 +25003,7 @@
             25,
             26
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-sneakers-pentru-copii-din-piele-16/"
     },
@@ -26590,7 +26588,7 @@
             33,
             34
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-261257/"
     },
@@ -26656,7 +26654,7 @@
             86,
             92
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/donsje-geaca-bomber-pentru-copii-cu-bumbac-3/"
     },
@@ -30388,12 +30386,9 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            10,
-            12,
-            14,
-            16
+            14
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/spyder-impulse-geaca-schi-copii-albastru-marime/"
     },
