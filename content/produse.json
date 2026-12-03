@@ -10,12 +10,7 @@
         "categorie_frunza": "/categorie/baieti-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "baieti",
-        "marimi": [
-            "L",
-            "M",
-            "S",
-            "XL"
-        ],
+        "marimi": [],
         "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-nike-jdb-ess-draft-jacket/"
@@ -933,7 +928,7 @@
             33,
             34
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-sneakers-pentru-copii-262274/"
     },
@@ -2119,8 +2114,6 @@
         "tip": "Geci & jachete",
         "gen": "baieti",
         "marimi": [
-            "68-76",
-            "77-88",
             "88-96",
             "96-104",
             "105-112",
@@ -2651,7 +2644,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/calvin-klein-jeans-geaca-copii/"
     },
@@ -5002,10 +4995,7 @@
             106,
             118,
             130,
-            142,
-            154,
-            166,
-            172
+            142
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -5476,7 +5466,7 @@
             116,
             122
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-kg0kg08927/"
     },
@@ -9265,7 +9255,7 @@
             28,
             29
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-incaltaminte-de-iarna-pentru-copii-2354700/"
     },
@@ -9383,7 +9373,7 @@
             40,
             41
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-cizme-de-iarna-pentru-copii-j36lcg/"
     },
@@ -10473,7 +10463,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-bluza-copii-ks0ks00707/"
     },
@@ -14215,9 +14205,15 @@
         "tip": "Geci & jachete",
         "gen": "baieti",
         "marimi": [
+            110,
+            120,
+            130,
             140,
+            150,
             152,
+            160,
             164,
+            170,
             176
         ],
         "cu_stoc": true,
@@ -17574,7 +17570,7 @@
             34,
             35
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-pantofi-de-iarna-din-nubuc-pentru-copii-shaylax/"
     },
@@ -17801,7 +17797,7 @@
             52,
             54
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-fular-circular-din-lana-pentru-copii-kuuraan/"
     },
@@ -20755,7 +20751,7 @@
             34,
             35
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-perth-sneakers-pentru-copii-0mems/"
     },
@@ -26588,7 +26584,7 @@
             33,
             34
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-261257/"
     },
@@ -27988,7 +27984,7 @@
             160,
             170
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/ea7-emporio-armani-geaca-bomber-pentru-copii-3/"
     },
@@ -29169,7 +29165,7 @@
             24,
             25
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-din-piele-261125/"
     },
@@ -31637,7 +31633,7 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            "112-116",
+            "116-122",
             "128-134",
             "140-146",
             "152-158",
@@ -31901,7 +31897,7 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            "112-116",
+            "116-122",
             "128-134",
             "140-146",
             "152-158",
@@ -31923,12 +31919,9 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            128,
-            140,
-            152,
-            164
+            140
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/swix-cross-geaca-de-schi-fond-copii-somon-marime/"
     },
