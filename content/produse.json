@@ -10,12 +10,7 @@
         "categorie_frunza": "/categorie/baieti-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "baieti",
-        "marimi": [
-            "L",
-            "M",
-            "S",
-            "XL"
-        ],
+        "marimi": [],
         "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-nike-jdb-ess-draft-jacket/"
@@ -1523,7 +1518,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii/"
     },
@@ -4862,7 +4857,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-l6yl09/"
     },
@@ -11964,6 +11959,11 @@
         "tip": "Ghete & cizme",
         "gen": "fete",
         "marimi": [
+            20,
+            21,
+            22,
+            23,
+            24,
             25,
             26,
             27,
@@ -14696,7 +14696,7 @@
             28,
             29
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-incaltaminte-de-iarna-pentru-copii-2350000/"
     },
@@ -24528,7 +24528,7 @@
             35,
             36
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-3/"
     },
@@ -26468,7 +26468,7 @@
             30,
             31
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-sneakers-pentru-copii-washiba-0bckn/"
     },
@@ -26585,7 +26585,7 @@
             33,
             34
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-261257/"
     },
@@ -26995,7 +26995,7 @@
             25,
             26
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-pantofi-pentru-copii-din-piele-8/"
     },
@@ -29071,11 +29071,6 @@
         "tip": "Ghete & cizme",
         "gen": "fete",
         "marimi": [
-            30,
-            31,
-            32,
-            33,
-            34,
             35,
             36,
             37,
@@ -29383,7 +29378,7 @@
             35,
             36
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/ugg-papuci-de-lana-pentru-copii-tasman-maxi-curly/"
     },
@@ -29877,16 +29872,9 @@
         "tip": "Pantofi",
         "gen": "unisex",
         "marimi": [
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35
+            29
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-enkkari-incaltaminte-copii-roz-marime/"
     },
@@ -30347,14 +30335,9 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            110,
-            116,
-            122,
-            128,
-            134,
             140
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-portit-geaca-iarna-copii-albastru-marime/"
     },
