@@ -10,7 +10,12 @@
         "categorie_frunza": "/categorie/baieti-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "baieti",
-        "marimi": [],
+        "marimi": [
+            "L",
+            "M",
+            "S",
+            "XL"
+        ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-nike-jdb-ess-draft-jacket/"
@@ -10486,7 +10491,7 @@
             25,
             26
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-botine-pentru-copii-2358400/"
     },
@@ -14696,7 +14701,7 @@
             28,
             29
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-incaltaminte-de-iarna-pentru-copii-2350000/"
     },
@@ -15884,7 +15889,7 @@
             130,
             140
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/didriksons-geaca-copii-neptun-kids-jkt-505985/"
     },
@@ -18146,7 +18151,7 @@
             158,
             164
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-bomber-de-tranzitie-fete-croiala-supradimensionata-fara-gluga/"
     },
@@ -20866,7 +20871,7 @@
             122,
             128
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/donsje-geaca-copii-suzan-jacket/"
     },
@@ -21032,7 +21037,7 @@
             134,
             140
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/mayoral-jacheta-pentru-copii-3/"
     },
@@ -23364,7 +23369,7 @@
             33,
             34
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/tommy-hilfiger-sneakers-pentru-copii-34369/"
     },
@@ -24528,7 +24533,7 @@
             35,
             36
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-3/"
     },
@@ -26791,7 +26796,7 @@
             "10-12 ani",
             "12-14 ani"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-manusi-de-schi-pentru-copii-hanskas/"
     },
@@ -30019,7 +30024,6 @@
         "tip": "Bluze, tricouri & hanorace",
         "gen": "unisex",
         "marimi": [
-            110,
             116,
             122,
             128,
@@ -31491,9 +31495,21 @@
         "tip": "Ghete & cizme",
         "gen": "unisex",
         "marimi": [
-            30
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-laplander-2-0-incaltaminte-de-iarna-copii-negru-marime/"
     },
