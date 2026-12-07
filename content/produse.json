@@ -1683,7 +1683,7 @@
             39,
             40
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-botine-copii/"
     },
@@ -2649,7 +2649,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/calvin-klein-jeans-geaca-copii/"
     },
@@ -2776,7 +2776,7 @@
             158,
             164
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/lego-geaca-copii/"
     },
@@ -14744,7 +14744,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-blugi-barrel-pentru-copii-barrel/"
     },
@@ -18151,7 +18151,7 @@
             158,
             164
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-bomber-de-tranzitie-fete-croiala-supradimensionata-fara-gluga/"
     },
@@ -18504,9 +18504,7 @@
         "categorie_frunza": "/categorie/unisex-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "unisex",
-        "marimi": [
-            "XL"
-        ],
+        "marimi": [],
         "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geaca-nike-y-nk-thermal-rpl-park20-fall-jacket/"
@@ -19135,7 +19133,7 @@
             116,
             122
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-kb0kb09852/"
     },
@@ -20596,7 +20594,7 @@
             35,
             36
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-1152410k/"
     },
@@ -20688,7 +20686,7 @@
             33,
             34
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-sneakers-pentru-copii-34231/"
     },
@@ -22038,7 +22036,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-16/"
     },
@@ -23501,7 +23499,7 @@
             38,
             39
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-sneakers-pentru-copii-35076/"
     },
@@ -23759,7 +23757,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-w2670/"
     },
@@ -23986,7 +23984,7 @@
             "128-134",
             "140-146"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/mini-rodini-geaca-copii-planet-26210105/"
     },
@@ -24533,7 +24531,7 @@
             35,
             36
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-3/"
     },
@@ -24896,7 +24894,7 @@
             23,
             24
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-incaltaminte-de-iarna-pentru-copii-23500/"
     },
@@ -25774,7 +25772,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-camasa-pentru-copii-cu-bumbac-kb0kb10601/"
     },
@@ -28062,7 +28060,7 @@
             34,
             35
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-cizme-de-iarna-pentru-copii-4/"
     },
@@ -30059,7 +30057,7 @@
             26,
             27
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-ekana-incaltaminte-pentru-copii-roz-marime/"
     },
