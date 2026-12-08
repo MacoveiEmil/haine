@@ -4387,7 +4387,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-kb0kb09887/"
     },
@@ -10624,7 +10624,15 @@
             24,
             25,
             26,
-            27
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -21813,7 +21821,7 @@
             152,
             164
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/columbia-vesta-pentru-copii-puffect-2090602/"
     },
@@ -24553,7 +24561,7 @@
             164,
             170
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/calvin-klein-jeans-geaca-copii-17/"
     },
@@ -26839,7 +26847,7 @@
             28,
             29
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-incaltaminte-de-iarna-pentru-copii-18/"
     },
