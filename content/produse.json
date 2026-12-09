@@ -31,10 +31,7 @@
         "categorie_frunza": "/categorie/unisex-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "unisex",
-        "marimi": [
-            4,
-            6
-        ],
+        "marimi": [],
         "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-nike-nkg-club-hbr-woven-jacket/"
@@ -1888,7 +1885,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/adidas-geaca-copii-jw2396/"
     },
@@ -2302,7 +2299,7 @@
             38,
             39
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-cizme-de-iarna-copii/"
     },
@@ -2727,7 +2724,7 @@
             158,
             164
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/pinko-geaca-copii/"
     },
@@ -4387,7 +4384,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-kb0kb09887/"
     },
@@ -8738,12 +8735,7 @@
             27,
             28,
             29,
-            30,
-            36,
-            37,
-            38,
-            39,
-            40
+            30
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -20602,7 +20594,7 @@
             35,
             36
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-1152410k/"
     },
@@ -24561,7 +24553,7 @@
             164,
             170
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/calvin-klein-jeans-geaca-copii-17/"
     },
@@ -26802,7 +26794,7 @@
             "10-12 ani",
             "12-14 ani"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-manusi-de-schi-pentru-copii-hanskas/"
     },
