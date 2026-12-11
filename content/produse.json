@@ -2531,7 +2531,13 @@
             32,
             33,
             34,
-            35
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -10370,7 +10376,7 @@
             40,
             41
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-bocanci-copii-d04hrc/"
     },
@@ -16703,7 +16709,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-camasa-pentru-copii-din-bumbac-kb0kb09554/"
     },
@@ -18037,7 +18043,7 @@
         "marimi": [
             37
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/cizme-youth-snowtrot-mid-material-pentru-baieti/"
     },
@@ -18869,7 +18875,7 @@
             24,
             25
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-pantofi-copii-3/"
     },
@@ -18937,7 +18943,7 @@
             22,
             23
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-sneakers-pentru-copii-6/"
     },
@@ -19942,7 +19948,7 @@
             134,
             140
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-pantaloni-copii-oikotie-5100010b/"
     },
@@ -23373,7 +23379,7 @@
             33,
             34
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/tommy-hilfiger-sneakers-pentru-copii-34369/"
     },
@@ -25865,7 +25871,7 @@
             38,
             39
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-cizme-de-iarna-pentru-copii/"
     },
@@ -27070,7 +27076,7 @@
             "10-12 ani",
             "12-14 ani"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-manusi-de-schi-pentru-copii-snoukka/"
     },
