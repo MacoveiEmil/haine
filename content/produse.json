@@ -31,11 +31,8 @@
         "categorie_frunza": "/categorie/unisex-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "unisex",
-        "marimi": [
-            4,
-            6
-        ],
-        "cu_stoc": true,
+        "marimi": [],
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-nike-nkg-club-hbr-woven-jacket/"
     },
@@ -1338,7 +1335,13 @@
             31,
             32,
             33,
-            34
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -1683,7 +1686,7 @@
             39,
             40
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-botine-copii/"
     },
@@ -4114,8 +4117,6 @@
         "tip": "Geci & jachete",
         "gen": "baieti",
         "marimi": [
-            104,
-            116,
             128,
             140,
             152,
@@ -8239,7 +8240,7 @@
             164,
             170
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/adidas-geaca-petrecuta-pentru-copii/"
     },
@@ -12283,12 +12284,7 @@
             104,
             110,
             116,
-            122,
-            128,
-            140,
-            152,
-            164,
-            176
+            122
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -14273,11 +14269,13 @@
         "tip": "Geci & jachete",
         "gen": "fete",
         "marimi": [
+            130,
+            142,
             154,
             166,
             172
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/colmar-geaca-de-puf-pentru-copii-caption/"
     },
@@ -14397,7 +14395,7 @@
             "XL",
             "XXL"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/tommy-jeans-hanorac-de-bumbac-pentru-copii/"
     },
@@ -16709,7 +16707,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-camasa-pentru-copii-din-bumbac-kb0kb09554/"
     },
@@ -18875,7 +18873,7 @@
             24,
             25
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-pantofi-copii-3/"
     },
@@ -18943,7 +18941,7 @@
             22,
             23
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-sneakers-pentru-copii-6/"
     },
@@ -21341,7 +21339,7 @@
             130,
             142
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/colmar-geaca-copii-glower-3/"
     },
@@ -22095,7 +22093,7 @@
             33,
             34
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-pentru-copii-5/"
     },
@@ -25871,7 +25869,7 @@
             38,
             39
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-cizme-de-iarna-pentru-copii/"
     },
@@ -27503,7 +27501,7 @@
             "164-170",
             "170-176"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/new-balance-geaca-petrecuta-pentru-copii-lakb0036/"
     },
@@ -28072,7 +28070,7 @@
             34,
             35
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-cizme-de-iarna-pentru-copii-4/"
     },
@@ -30060,14 +30058,7 @@
         "tip": "Pantofi",
         "gen": "unisex",
         "marimi": [
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27
+            22
         ],
         "cu_stoc": false,
         "descriere_versiune": "v7",
