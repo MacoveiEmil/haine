@@ -5753,6 +5753,12 @@
         "tip": "Ghete & cizme",
         "gen": "fete",
         "marimi": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
             36,
             37,
             38,
@@ -6959,11 +6965,7 @@
             28,
             29,
             30,
-            31,
-            32,
-            33,
-            34,
-            35
+            31
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -10468,7 +10470,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-bluza-copii-ks0ks00707/"
     },
@@ -11543,7 +11545,7 @@
             26,
             27
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-gisli-sneakers-pentru-copii-b461ne/"
     },
@@ -13267,7 +13269,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-blugi-pentru-copii-baggy-kb0kb10417/"
     },
@@ -13374,7 +13376,7 @@
             24,
             25
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-261133/"
     },
@@ -15701,7 +15703,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-camasa-pentru-copii-cu-bumbac/"
     },
@@ -16113,7 +16115,7 @@
             158,
             164
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-pantaloni-pentru-sporturi-de-iarna-pentru-copii-viekkala/"
     },
@@ -17113,6 +17115,7 @@
         "tip": "Sandale",
         "gen": "unisex",
         "marimi": [
+            28,
             29,
             30,
             31,
@@ -17812,7 +17815,7 @@
             52,
             54
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-fular-circular-din-lana-pentru-copii-kuuraan/"
     },
@@ -17957,7 +17960,7 @@
             23,
             24
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/froddo-ghete-de-iarna-pentru-copii-din-piele-basco-tex/"
     },
@@ -19141,7 +19144,7 @@
             116,
             122
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-kb0kb09852/"
     },
@@ -19495,7 +19498,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-camasa-copii/"
     },
@@ -22044,7 +22047,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-16/"
     },
@@ -22362,7 +22365,7 @@
             "S",
             "XS"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/tommy-jeans-cardigan-copii-3/"
     },
@@ -23812,7 +23815,7 @@
             22,
             23
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-pantofi-pentru-copii-din-piele-261152/"
     },
@@ -23969,7 +23972,7 @@
             26,
             27
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii/"
     },
@@ -24305,7 +24308,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-blugi-pentru-copii-barrel/"
     },
@@ -24539,7 +24542,7 @@
             35,
             36
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-3/"
     },
@@ -26802,7 +26805,7 @@
             "10-12 ani",
             "12-14 ani"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-manusi-de-schi-pentru-copii-hanskas/"
     },
@@ -27006,7 +27009,7 @@
             25,
             26
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-pantofi-pentru-copii-din-piele-8/"
     },
@@ -28186,7 +28189,7 @@
             33,
             34
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-9/"
     },
@@ -31303,8 +31306,20 @@
         "categorie_frunza": "/categorie/unisex-incaltaminte-ghete-cizme/",
         "tip": "Ghete & cizme",
         "gen": "unisex",
-        "marimi": [],
-        "cu_stoc": false,
+        "marimi": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+        ],
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-talves-incaltaminte-de-iarna-copii-albastru-marime/"
     },
@@ -32149,7 +32164,7 @@
             "140-146",
             "152-158"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/alpine-pro-nurga-geaca-pentru-copii-roz-marime/"
     },
