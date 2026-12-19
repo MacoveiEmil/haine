@@ -1689,7 +1689,7 @@
             39,
             40
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-botine-copii/"
     },
@@ -1894,7 +1894,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/adidas-geaca-copii-jw2396/"
     },
@@ -2308,7 +2308,7 @@
             38,
             39
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-cizme-de-iarna-copii/"
     },
@@ -4872,7 +4872,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-l6yl09/"
     },
@@ -14703,7 +14703,7 @@
             28,
             29
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-incaltaminte-de-iarna-pentru-copii-2350000/"
     },
@@ -16110,7 +16110,7 @@
             158,
             164
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-pantaloni-pentru-sporturi-de-iarna-pentru-copii-viekkala/"
     },
@@ -18154,7 +18154,7 @@
             158,
             164
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-bomber-de-tranzitie-fete-croiala-supradimensionata-fara-gluga/"
     },
@@ -20717,7 +20717,7 @@
             "158-166",
             167
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-w2607/"
     },
@@ -21017,7 +21017,7 @@
             152,
             164
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/columbia-geaca-copii-puffect-2089992/"
     },
@@ -24305,7 +24305,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-blugi-pentru-copii-barrel/"
     },
@@ -25362,7 +25362,7 @@
             23,
             24
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-incaltaminte-de-iarna-pentru-copii-23547/"
     },
@@ -26596,7 +26596,7 @@
             33,
             34
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-261257/"
     },
@@ -27499,7 +27499,7 @@
             "164-170",
             "170-176"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/new-balance-geaca-petrecuta-pentru-copii-lakb0036/"
     },
@@ -30239,19 +30239,9 @@
         "tip": "Sandale",
         "gen": "unisex",
         "marimi": [
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38
+            30
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-talsi-sandale-pentru-copii-rosu-marime/"
     },
@@ -30335,9 +30325,14 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
+            110,
+            116,
+            122,
+            128,
+            134,
             140
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-portit-geaca-iarna-copii-albastru-marime/"
     },
@@ -32147,11 +32142,7 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            "104-110",
-            "116-122",
-            "128-134",
-            "140-146",
-            "152-158"
+            "116-122"
         ],
         "cu_stoc": false,
         "descriere_versiune": "v7",
