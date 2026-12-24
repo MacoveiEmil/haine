@@ -1935,7 +1935,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-ks0ks00657/"
     },
@@ -5573,9 +5573,7 @@
             28,
             29,
             30,
-            31,
-            32,
-            34
+            31
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -9736,7 +9734,7 @@
             164,
             170
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/calvin-klein-jeans-geaca-bomber-pentru-copii/"
     },
@@ -10464,7 +10462,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-bluza-copii-ks0ks00707/"
     },
@@ -11206,7 +11204,7 @@
             "158-166",
             167
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-j6yl10/"
     },
@@ -11539,7 +11537,7 @@
             26,
             27
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-gisli-sneakers-pentru-copii-b461ne/"
     },
@@ -20712,7 +20710,7 @@
             "158-166",
             167
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-w2607/"
     },
@@ -22617,7 +22615,7 @@
             "118-122",
             "122-125"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-jacheta-pentru-copii-4/"
     },
@@ -23760,7 +23758,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-w2670/"
     },
@@ -24534,7 +24532,7 @@
             35,
             36
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-3/"
     },
@@ -26797,7 +26795,7 @@
             "10-12 ani",
             "12-14 ani"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-manusi-de-schi-pentru-copii-hanskas/"
     },
@@ -27494,7 +27492,7 @@
             "164-170",
             "170-176"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/new-balance-geaca-petrecuta-pentru-copii-lakb0036/"
     },
@@ -32127,9 +32125,13 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            "116-122"
+            "104-110",
+            "116-122",
+            "128-134",
+            "140-146",
+            "152-158"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/alpine-pro-nurga-geaca-pentru-copii-roz-marime/"
     },
