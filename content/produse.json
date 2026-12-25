@@ -89,9 +89,7 @@
         "categorie_frunza": "/categorie/unisex-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "unisex",
-        "marimi": [
-            5
-        ],
+        "marimi": [],
         "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/geaca-nike-nkn-seamless-quilt-puffer-jkt/"
@@ -22615,7 +22613,7 @@
             "118-122",
             "122-125"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-jacheta-pentru-copii-4/"
     },
@@ -30349,9 +30347,12 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            14
+            10,
+            12,
+            14,
+            16
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/spyder-impulse-geaca-schi-copii-albastru-marime/"
     },
