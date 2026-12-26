@@ -8525,7 +8525,7 @@
             "118-122",
             "122-125"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-reversibila-pentru-copii-k5bl08/"
     },
@@ -9816,11 +9816,16 @@
         "tip": "Pantofi",
         "gen": "unisex",
         "marimi": [
+            19,
+            20,
+            21,
+            22,
+            23,
             24,
             25,
             26
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-pentru-copii-din-piele-261152/"
     },
@@ -15138,7 +15143,7 @@
             166,
             172
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/mayoral-jacheta-din-amestec-de-in-pentru-copii/"
     },
@@ -15455,7 +15460,7 @@
             "128-134",
             "140-146"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/mini-rodini-geaca-bomber-pentru-copii-e-t/"
     },
@@ -27735,7 +27740,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-longsleeve-pentru-copii-din-bumbac-kb0kb09664/"
     },
