@@ -1891,7 +1891,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/adidas-geaca-copii-jw2396/"
     },
@@ -8740,7 +8740,12 @@
             27,
             28,
             29,
-            30
+            30,
+            36,
+            37,
+            38,
+            39,
+            40
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -12279,7 +12284,12 @@
             104,
             110,
             116,
-            122
+            122,
+            128,
+            140,
+            152,
+            164,
+            176
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -16240,7 +16250,10 @@
             106,
             118,
             130,
-            142
+            142,
+            154,
+            166,
+            172
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -18935,7 +18948,7 @@
             22,
             23
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-sneakers-pentru-copii-6/"
     },
@@ -23349,7 +23362,7 @@
             92,
             98
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-salopeta-pentru-copii-mjosa-3/"
     },
@@ -24535,7 +24548,7 @@
             35,
             36
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-3/"
     },
@@ -26343,7 +26356,7 @@
             22,
             23
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-261152/"
     },
@@ -27740,7 +27753,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-longsleeve-pentru-copii-din-bumbac-kb0kb09664/"
     },
