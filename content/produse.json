@@ -954,7 +954,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-copii-l6rl09/"
     },
@@ -11212,7 +11212,7 @@
             "158-166",
             167
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-petrecuta-pentru-copii-j6yl10/"
     },
@@ -12957,7 +12957,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-de-blugi-pentru-copii-l6rl13/"
     },
@@ -16250,10 +16250,7 @@
             106,
             118,
             130,
-            142,
-            154,
-            166,
-            172
+            142
         ],
         "cu_stoc": true,
         "descriere_versiune": "v7",
@@ -18690,7 +18687,7 @@
             38,
             39
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-bocanci-copii-3/"
     },
@@ -19461,7 +19458,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-copii-wh762/"
     },
@@ -21052,7 +21049,7 @@
             134,
             140
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/mayoral-jacheta-pentru-copii-3/"
     },
@@ -22631,7 +22628,7 @@
             "118-122",
             "122-125"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-jacheta-pentru-copii-4/"
     },
@@ -24548,7 +24545,7 @@
             35,
             36
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/ugg-lowmel-sneakers-pentru-copii-3/"
     },
@@ -31924,9 +31921,12 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            140
+            128,
+            140,
+            152,
+            164
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/swix-cross-geaca-de-schi-fond-copii-somon-marime/"
     },
