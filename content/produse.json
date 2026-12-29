@@ -1891,7 +1891,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/adidas-geaca-copii-jw2396/"
     },
@@ -5354,7 +5354,7 @@
             28,
             29
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/primigi-cizme-de-iarna-copii/"
     },
@@ -8429,7 +8429,7 @@
             "158-164",
             "168-172"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/napapijri-geaca-copii-rainforest-wi-np0a4hhk1761/"
     },
@@ -11323,7 +11323,7 @@
             "128-134",
             "140-146"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/mini-rodini-geaca-copii-mammoths/"
     },
@@ -16710,7 +16710,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-camasa-pentru-copii-din-bumbac-kb0kb09554/"
     },
@@ -17818,7 +17818,7 @@
             52,
             54
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-fular-circular-din-lana-pentru-copii-kuuraan/"
     },
@@ -24311,7 +24311,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-blugi-pentru-copii-barrel/"
     },
@@ -25873,7 +25873,7 @@
             38,
             39
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-cizme-de-iarna-pentru-copii/"
     },
@@ -26485,7 +26485,7 @@
             30,
             31
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-sneakers-pentru-copii-washiba-0bckn/"
     },
@@ -29462,7 +29462,7 @@
             24,
             25
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-incaltaminte-de-iarna-pentru-copii-din-piele-5/"
     },
@@ -31921,12 +31921,9 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            128,
-            140,
-            152,
-            164
+            128
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/swix-cross-geaca-de-schi-fond-copii-somon-marime/"
     },
