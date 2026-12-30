@@ -4700,7 +4700,7 @@
             "166-175",
             175
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-geaca-copii-l6rl11/"
     },
@@ -11189,7 +11189,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-pulover-copii/"
     },
@@ -15706,7 +15706,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-camasa-pentru-copii-cu-bumbac/"
     },
@@ -17003,7 +17003,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-cardigan-pentru-copii-din-bumbac-kg0kg09361/"
     },
@@ -22073,7 +22073,7 @@
             "118-122",
             "122-125"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-jacheta-pentru-copii-w2661/"
     },
@@ -25873,7 +25873,7 @@
             38,
             39
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-cizme-de-iarna-pentru-copii/"
     },
@@ -26808,7 +26808,7 @@
             "10-12 ani",
             "12-14 ani"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-manusi-de-schi-pentru-copii-hanskas/"
     },
@@ -26831,7 +26831,7 @@
             "10-12 ani",
             "12-14 ani"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-manusi-de-schi-pentru-copii-kajastus/"
     },
@@ -27750,7 +27750,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-longsleeve-pentru-copii-din-bumbac-kb0kb09664/"
     },
