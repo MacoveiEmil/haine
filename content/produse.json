@@ -8429,7 +8429,7 @@
             "158-164",
             "168-172"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/napapijri-geaca-copii-rainforest-wi-np0a4hhk1761/"
     },
@@ -18877,7 +18877,7 @@
             24,
             25
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-pantofi-copii-3/"
     },
@@ -21713,7 +21713,7 @@
             28,
             29
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-sneakers-pentru-copii-33932/"
     },
@@ -22050,7 +22050,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-16/"
     },
@@ -22628,7 +22628,7 @@
             "118-122",
             "122-125"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/guess-jacheta-pentru-copii-4/"
     },
@@ -27012,7 +27012,7 @@
             25,
             26
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-pantofi-pentru-copii-din-piele-8/"
     },
@@ -28436,7 +28436,7 @@
             116,
             122
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "",
         "pagina": "/produs/tommy-hilfiger-longsleeve-pentru-copii-din-bumbac-6/"
     },
@@ -30303,9 +30303,19 @@
         "tip": "Ghete & cizme",
         "gen": "unisex",
         "marimi": [
-            34
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-hallava-incaltaminte-pentru-copii-maro-marime/"
     },
@@ -32141,13 +32151,9 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            "104-110",
-            "116-122",
-            "128-134",
-            "140-146",
-            "152-158"
+            "116-122"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/alpine-pro-nurga-geaca-pentru-copii-roz-marime/"
     },
