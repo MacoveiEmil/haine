@@ -89,7 +89,9 @@
         "categorie_frunza": "/categorie/unisex-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "unisex",
-        "marimi": [],
+        "marimi": [
+            5
+        ],
         "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/geaca-nike-nkn-seamless-quilt-puffer-jkt/"
@@ -5802,7 +5804,7 @@
             22,
             23
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-sneakers-pentru-copii-ciufciuf/"
     },
@@ -14754,7 +14756,7 @@
             164,
             176
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-blugi-barrel-pentru-copii-barrel/"
     },
@@ -16710,7 +16712,7 @@
             164,
             176
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-camasa-pentru-copii-din-bumbac-kb0kb09554/"
     },
@@ -17344,7 +17346,7 @@
             34,
             35
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-sneakers-pentru-copii-washiba-x-disney-princess/"
     },
@@ -18374,7 +18376,7 @@
             158,
             164
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-softshell-pentru-fete-rezistenta-la-vant-gluga-hidrofob/"
     },
@@ -18877,7 +18879,7 @@
             24,
             25
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-pantofi-copii-3/"
     },
@@ -18945,7 +18947,7 @@
             22,
             23
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/biomecanics-sneakers-pentru-copii-6/"
     },
@@ -19147,7 +19149,7 @@
             116,
             122
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/tommy-hilfiger-geaca-copii-kb0kb09852/"
     },
@@ -22734,7 +22736,7 @@
             "128-134",
             "140-146"
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/mini-rodini-geaca-copii-ritzratz-4/"
     },
@@ -27078,7 +27080,7 @@
             "10-12 ani",
             "12-14 ani"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-manusi-de-schi-pentru-copii-snoukka/"
     },
@@ -30036,17 +30038,9 @@
         "tip": "Bluze, tricouri & hanorace",
         "gen": "unisex",
         "marimi": [
-            116,
-            122,
-            128,
-            134,
-            140,
-            146,
-            152,
-            158,
-            164
+            128
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-viisas-tricou-pentru-copii-mix-marime/"
     },
