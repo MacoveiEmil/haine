@@ -10,12 +10,7 @@
         "categorie_frunza": "/categorie/baieti-imbracaminte-geci-jachete/",
         "tip": "Geci & jachete",
         "gen": "baieti",
-        "marimi": [
-            "L",
-            "M",
-            "S",
-            "XL"
-        ],
+        "marimi": [],
         "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/jacheta-nike-jdb-ess-draft-jacket/"
@@ -5804,7 +5799,7 @@
             22,
             23
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-sneakers-pentru-copii-ciufciuf/"
     },
@@ -6838,7 +6833,7 @@
             "30/30",
             "30/32"
         ],
-        "cu_stoc": false,
+        "cu_stoc": true,
         "descriere_versiune": "",
         "pagina": "/produs/tommy-jeans-blugi-copii/"
     },
@@ -10609,7 +10604,7 @@
             38,
             39
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/geox-sandale-copii-borealis-j450re/"
     },
@@ -21345,7 +21340,7 @@
             130,
             142
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/colmar-geaca-copii-glower-3/"
     },
@@ -23361,7 +23356,7 @@
             92,
             98
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-salopeta-pentru-copii-mjosa-3/"
     },
@@ -30499,12 +30494,9 @@
         "tip": "Geci & jachete",
         "gen": "unisex",
         "marimi": [
-            80,
-            86,
-            92,
-            98
+            92
         ],
-        "cu_stoc": true,
+        "cu_stoc": false,
         "descriere_versiune": "v7",
         "pagina": "/produs/reima-mjosa-overal-softshell-pentru-copii-roz-marime/"
     },
